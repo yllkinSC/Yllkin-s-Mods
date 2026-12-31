@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Health - Yllkin's Mods</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Yllkin's <span>Mods</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="mods.html">Моды</a></li>
+            <li><a href="about.html">О проекте</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <a href="mods.html" style="color: var(--accent); text-decoration: none;">← Назад к каталогу</a>
+        
+        <div class="mod-detail">
+            <div class="mod-main">
+                <span class="mod-badge new">Новое</span>
+                <h1 style="color: #fff; margin: 15px 0;">Best Health</h1>
+                <p style="color: var(--text-muted); margin-bottom: 30px;">
+                    Улучшенное отображение здоровья в StickFigures.fun
+                </p>
+
+                <div class="mod-content">
+                    <h2>📝 Описание</h2>
+                    <p>
+                        Мод <strong>Best Health</strong> делает отображение здоровья в игре 
+                        более удобным и информативным. Стандартный индикатор здоровья 
+                        не всегда даёт полную картину — этот мод решает эту проблему.
+                    </p>
+                    <p>
+                        После установки вы получите более читаемый и понятный интерфейс здоровья, 
+                        что особенно полезно в напряжённых моментах игры.
+                    </p>
+
+                    <h2>✨ Что делает мод</h2>
+                    <ul>
+                        <li>Улучшает визуальное отображение индикатора здоровья</li>
+                        <li>Делает шкалу здоровья более читаемой</li>
+                        <li>Добавляет удобные визуальные подсказки</li>
+                        <li>Не влияет на производительность игры</li>
+                        <li>Легко включается и выключается</li>
+                    </ul>
+
+                    <h2>📋 Инструкция по установке</h2>
+                    <div class="install-steps">
+                        <ol>
+                            <li>Скачайте архив <strong>Best-Health.zip</strong> по кнопке справа</li>
+                            <li>Запустите игру <strong>StickFigures.fun</strong></li>
+                            <li>В игре нажмите клавишу <strong>H</strong> — откроется меню модов</li>
+                            <li>Перетащите (закиньте) скачанный <strong>.zip-файл</strong> в открывшееся окно</li>
+                            <li>Мод автоматически установится и активируется — новый интерфейс здоровья появится в игре</li>
+                        </ol>
+                    </div>
+
+                    <h2>💡 Подсказка</h2>
+                    <p>
+                        Чтобы отключить или удалить мод, снова нажмите <strong>H</strong> в игре — 
+                        в меню модов вы сможете управлять всеми установленными модификациями.
+                    </p>
+
+                    <h2>⚠️ Важно</h2>
+                    <p>
+                        Убедитесь, что вы скачали именно <strong>.zip</strong> архив — не распаковывайте его 
+                        вручную, игра сама обработает файл при загрузке через меню модов.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mod-sidebar">
+                <h3>📥 Скачать мод</h3>
+                <a href="Best-Health.zip" class="btn btn-primary" id="downloadBtn" style="width: 100%; text-align: center; margin-bottom: 20px;" download>
+                    ⬇ Скачать .zip
+                </a>
+
+                <h3>📊 Информация</h3>
+                <div class="info-row">
+                    <span class="info-label">Версия:</span>
+                    <span class="info-value">1.0</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Обновлён:</span>
+                    <span class="info-value">31.12.2026</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Категория:</span>
+                    <span class="info-value">Интерфейс</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Установка:</span>
+                    <span class="info-value">Через меню (H)</span>
+                </div>
+
+                <button class="btn btn-secondary" id="reportBtn" style="width: 100%; margin-top: 20px;">
+                    🚨 Сообщить о проблеме
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="reportModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h2 style="color: var(--accent); margin-bottom: 15px;">Сообщить о проблеме</h2>
+            <p style="color: #ccc; margin-bottom: 20px;">
+                Если вы столкнулись с ошибкой или у вас есть предложение по улучшению мода, 
+                свяжитесь с автором через социальные сети на странице «О проекте».
+            </p>
+            <a href="about.html" class="btn btn-primary" style="width: 100%; text-align: center;">Перейти к контактам</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Главная</a>
+                <a href="mods.html">Моды</a>
+                <a href="about.html">О проекте</a>
+            </div>
+            <p class="footer-copy">© 2026 Yllkin's Mods</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
